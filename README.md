@@ -36,6 +36,8 @@ Then open http://localhost:8080
 - To stop: press Ctrl + C, then run `docker compose down`.
 - Status: Docker setup included; not yet tested on the author's machine.
 
+Tested: `docker compose up --build` starts the app and shows the main screen at http://localhost:8080.
+
 
 ## Install and run (Without Docker)
 
