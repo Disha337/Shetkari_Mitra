@@ -5,6 +5,9 @@ A mobile-friendly, Marathi-first farming companion built with React and Vite. It
 
 **No API keys or backend required.** Diary entries are stored in the browser's `localStorage`, with a memory fallback and a visible note if persistent storage is unavailable.
 
+## Live Demo
+https://shetkari-mitra-seven.vercel.app/
+
 ## Features
 
 - Marathi-first voice and typed interaction.
