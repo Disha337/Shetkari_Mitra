@@ -5,8 +5,6 @@ A mobile-friendly, Marathi-first farming companion built with React and Vite. It
 
 **No API keys or backend required.** Diary entries are stored in the browser's `localStorage`, with a memory fallback and a visible note if persistent storage is unavailable.
 
-## Live Demo
-https://shetkari-mitra-seven.vercel.app/
 
 ## Features
 
@@ -23,7 +21,23 @@ https://shetkari-mitra-seven.vercel.app/
 - Android Chrome and an internet connection for phone voice testing.
 - Microphone permission for voice input.
 
-## Install and run
+## Live Demo
+https://shetkari-mitra-seven.vercel.app/
+
+## Run with Docker (one command)
+
+```bash
+docker compose up --build
+```
+
+Then open http://localhost:8080
+
+- No API keys or environment variables are needed.
+- To stop: press Ctrl + C, then run `docker compose down`.
+- Status: Docker setup included; not yet tested on the author's machine.
+
+
+## Install and run (Without Docker)
 
 ```bash
 npm install
